@@ -1,0 +1,33 @@
+{
+  "name": "dsh-wide-mode",
+  "version": "2.1.0",
+  "description": "DSH mobile landscape mode: auto-expand the sidebar, fill the content column, and scale font sizes to the screen — a desktop-like layout when you rotate your phone.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "inject": [],
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "landscape",
+    "wide-screen",
+    "responsive",
+    "mobile"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
